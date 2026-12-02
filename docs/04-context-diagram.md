@@ -1,6 +1,8 @@
 # 4. Контекстная диаграмма
 
-<img width="809" height="437" alt="image" src="https://github.com/user-attachments/assets/467ac153-e2ea-49fe-a71f-36bc9bce0b59" />
+
+<img width="1264" height="669" alt="image" src="https://github.com/user-attachments/assets/de15a55c-5070-460e-9acc-9a06fe0f17f2" />
+
 
 
 Планшет — внешнее устройство. Закупкой и обслуживанием занимается ИТ-служба, планшет может падать независимо от системы. Система лишь обменивается с ним данными.
